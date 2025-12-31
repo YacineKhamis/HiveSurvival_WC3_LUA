@@ -68,6 +68,9 @@ Icon
 # IDE / Editors
 # -----------------------------------------------------------------------------
 
+# Claude Code
+.claude/settings.local.json
+
 # VSCode
 .vscode/settings.json
 .vscode/tasks.json
