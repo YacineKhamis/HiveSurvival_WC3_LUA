@@ -1,0 +1,171 @@
+# =============================================================================
+# Hive Survival - Warcraft 3 Git Ignore
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# World Editor Files
+# -----------------------------------------------------------------------------
+
+# Fichiers temporaires World Editor
+*.w3x~
+*.w3m~
+*.w3n~
+*.w3v~
+
+# Fichiers de backup World Editor
+*.w3x.backup
+*.w3m.backup
+*.w3n.backup
+
+# Fichiers de cache MPQ
+*.mpq~
+*.mpq.tmp
+
+# -----------------------------------------------------------------------------
+# Map Build / Output
+# -----------------------------------------------------------------------------
+
+# Map compilée (optionnel - décommenter si vous ne voulez pas versionner la map)
+# map/*.w3x
+# map/*.w3m
+
+# WorldEditorMap peut être généré - ignorer si vous avez juste besoin des sources
+# WorldEditorMap/
+
+# -----------------------------------------------------------------------------
+# Windows
+# -----------------------------------------------------------------------------
+
+# Thumbnails
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+
+# Folder config file
+[Dd]esktop.ini
+
+# Recycle Bin
+$RECYCLE.BIN/
+
+# Windows shortcuts
+*.lnk
+
+# -----------------------------------------------------------------------------
+# macOS
+# -----------------------------------------------------------------------------
+
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon must end with two \r
+Icon
+
+# Thumbnails
+._*
+
+# -----------------------------------------------------------------------------
+# IDE / Editors
+# -----------------------------------------------------------------------------
+
+# VSCode
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/*.code-snippets
+
+# Keep workspace file but ignore local settings
+# *.code-workspace
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# JetBrains IDEs (IntelliJ IDEA, WebStorm, etc.)
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# -----------------------------------------------------------------------------
+# Logs & Temporary Files
+# -----------------------------------------------------------------------------
+
+# Logs généraux
+*.log
+logs/
+*.tmp
+*.temp
+
+# War3 logs (générés localement)
+War3log.txt
+war3.log
+
+# Profiling outputs
+profiler_*.txt
+
+# -----------------------------------------------------------------------------
+# Node.js (si vous utilisez des outils de build)
+# -----------------------------------------------------------------------------
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# -----------------------------------------------------------------------------
+# Build / Dist (si vous avez un build process)
+# -----------------------------------------------------------------------------
+
+dist/
+build/
+out/
+*.min.lua
+
+# -----------------------------------------------------------------------------
+# Tests
+# -----------------------------------------------------------------------------
+
+test-output/
+coverage/
+*.test.lua~
+
+# -----------------------------------------------------------------------------
+# Documentation Generated
+# -----------------------------------------------------------------------------
+
+# Si vous générez de la doc automatiquement (LuaDoc, etc.)
+doc/generated/
+api-docs/
+
+# -----------------------------------------------------------------------------
+# Fichiers Personnels
+# -----------------------------------------------------------------------------
+
+# Notes personnelles
+NOTES_PERSO.md
+TODO_PERSO.md
+.scratch/
+
+# Configurations locales
+.env
+.env.local
+config.local.lua
+
+# -----------------------------------------------------------------------------
+# Misc
+# -----------------------------------------------------------------------------
+
+# Fichiers null/test
+nul
+null

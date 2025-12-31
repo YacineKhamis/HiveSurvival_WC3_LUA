@@ -1,0 +1,51 @@
+# =============================================================================
+# Hive Survival - Git Attributes
+# =============================================================================
+
+# Auto detect text files and normalize line endings to LF in the repository
+* text=auto
+
+# Lua files - normalize to LF
+*.lua text eol=lf
+
+# Markdown files - normalize to LF
+*.md text eol=lf
+
+# JSON files - normalize to LF
+*.json text eol=lf
+
+# YAML files - normalize to LF
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Shell scripts - normalize to LF
+*.sh text eol=lf
+
+# Batch files - keep CRLF (Windows)
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# World Editor files - treat as binary
+*.w3x binary
+*.w3m binary
+*.w3n binary
+*.w3v binary
+*.mpq binary
+
+# Images
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.tga binary
+*.blp binary
+
+# Audio
+*.mp3 binary
+*.wav binary
+*.ogg binary
+
+# Models
+*.mdx binary
+*.mdl binary

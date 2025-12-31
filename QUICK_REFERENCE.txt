@@ -1,0 +1,75 @@
+═══════════════════════════════════════════════════════════════════
+  HIVE SURVIVAL - ORDRE DES SCRIPTS (COPIER-COLLER)
+═══════════════════════════════════════════════════════════════════
+
+📋 ORDRE EXACT (15 scripts):
+
+┌─────────────────────┬──────────────────────────────────────────────┐
+│ Script Document     │ Fichier Source                               │
+├─────────────────────┼──────────────────────────────────────────────┤
+│ 00-OnInit          │ libraries\OnInit.lua                         │
+│ 10-constants       │ src\config\constants.lua                     │
+│ 11-biomes          │ src\config\biomes.lua                        │
+│ 12-waves           │ src\config\waves.lua                         │
+│ 20-math            │ src\utils\math.lua                           │
+│ 21-player          │ src\utils\player.lua                         │
+│ 22-profiler        │ src\utils\profiler.lua                       │
+│ 30-save-load       │ src\systems\save-load.lua                    │
+│ 31-proc-gen        │ src\systems\proc-gen.lua                     │
+│ 32-biome-selector  │ src\systems\biome-selector.lua               │
+│ 33-player-manager  │ src\systems\player-manager.lua               │
+│ 34-wave-manager    │ src\systems\wave-manager.lua                 │
+│ 35-game-state      │ src\systems\game-state.lua                   │
+│ 36-multiboard      │ src\systems\multiboard.lua                   │
+│ 99-main            │ src\main.lua                                 │
+└─────────────────────┴──────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════
+
+⚠️ POINTS CRITIQUES:
+
+1. 00-OnInit DOIT être EN PREMIER (sinon crash!)
+2. 99-main DOIT être EN DERNIER (sinon errors!)
+3. Respecter l'ordre alphabétique (World Editor charge dans cet ordre)
+
+═══════════════════════════════════════════════════════════════════
+
+📝 WORKFLOW:
+
+Pour CHAQUE ligne du tableau:
+
+1. World Editor → Ctrl+U (Module Manager)
+2. Clic droit → New → Script
+3. Nommer: "XX-nom" (ex: "00-OnInit")
+4. VSCode → Ouvrir fichier source
+5. Ctrl+A (tout sélectionner)
+6. Ctrl+C (copier)
+7. World Editor → Script Document → Ctrl+V (coller)
+8. Ctrl+S (sauvegarder map)
+9. Répéter pour le suivant
+
+═══════════════════════════════════════════════════════════════════
+
+✅ CHECKLIST AVANT TEST (F9):
+
+□ 15 scripts copiés
+□ 00-OnInit en premier
+□ 99-main en dernier
+□ Ordre alphabétique correct
+□ Map sauvegardée (Ctrl+S)
+
+═══════════════════════════════════════════════════════════════════
+
+🐛 ERREURS COMMUNES:
+
+"OnInit is nil"          → 00-OnInit manquant ou mal placé
+"Constants is nil"       → 10-constants manquant
+"SaveLoad is nil"        → 30-save-load après player-manager
+Crash au save            → Caractère % non-échappé
+Compile OK, crash test   → FourCC codes invalides
+
+═══════════════════════════════════════════════════════════════════
+
+💾 BASE PATH: E:\Perso\War3Editor\HiveTry_Dec25\
+
+═══════════════════════════════════════════════════════════════════
